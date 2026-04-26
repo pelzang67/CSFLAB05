@@ -1,0 +1,10 @@
+customers = Queue()
+customers.enqueue("Sonam")
+customers.enqueue("Pema")
+customers.enqueue("Karma")
+
+print("Customers waiting:")
+customers.display()
+print("Serving customer:", customers.dequeue())
+print("Remaining queue:")
+customers.display()
